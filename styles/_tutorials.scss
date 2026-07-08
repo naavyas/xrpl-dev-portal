@@ -96,6 +96,27 @@ $whats-new-footers: (
     gap: 0.6rem;
   }
 
+  // Drop the body's own padding and hand it to the link, so the link fills the
+  // entire body box (padding included) and clicks anywhere in the body navigate.
+  .card-body {
+    padding: 0;
+    display: flex;
+  }
+
+  .card-body-link {
+    flex: 1;
+    display: block;
+    padding: 1rem 1.5rem;
+    color: inherit;
+    text-decoration: none;
+
+    &:hover,
+    &:focus {
+      color: inherit;
+      text-decoration: none;
+    }
+  }
+
   .contribution-icon {
     background: rgba($blue-purple-500, 0.15);
     color: $blue-purple-300;
